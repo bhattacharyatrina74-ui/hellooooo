@@ -1,0 +1,54 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Square Calculator</title>
+    <script>
+        // Function with a parameter
+        function calculateSquare(num) {
+            return num * num;
+        }
+
+        // Function to handle button click
+        function showSquare() {
+            // Get the value from the input field
+            let number = document.getElementById("numberInput").value;
+
+            // Convert to number type
+            number = Number(number);
+
+            // Call calculateSquare and show result
+            let result = calculateSquare(number);
+            alert("The square of " + number + " is: " + result);
+        }
+    </script>
+</head>
+<body>
+    <h2>Square Calculator</h2>
+    <label>Enter a number:</label>
+    <input type="text" id="numberInput" />
+    <button onclick="showSquare()">Calculate Square</button>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Var, Let, Const Scope Demo</title>
+</head>
+<body>
+  <script>
+    {
+      // Declaring variables inside a block
+      var varVariable = "I am var";
+      let letVariable = "I am let";
+      const constVariable = "I am const";
+    }
+
+    // Trying to access them outside the block
+    console.log("varVariable:", varVariable);   // ✅ Accessible
+    console.log("letVariable:", typeof letVariable);   // ❌ Not accessible
+    console.log("constVariable:", typeof constVariable); // ❌ Not accessible
+  </script>
+</body>
+</html>
